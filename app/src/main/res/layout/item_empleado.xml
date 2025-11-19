@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+CardView es un contenedor que crea una "tarjeta" con sombra y bordes redondeados.
+Es perfecto para dar un aspecto moderno a cada elemento de una lista.
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <!--
+    Un LinearLayout apila los elementos uno debajo de otro (por el orientation="vertical").
+    -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- TextView para el Nombre del Empleado -->
+        <TextView
+            android:id="@+id/tvNombre"
+            android:text="Nombre"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- TextView para el Puesto -->
+        <TextView
+            android:id="@+id/tvPuesto"
+            android:text="Puesto"
+            android:textColor="#666"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- TextView para el Teléfono -->
+        <TextView
+            android:id="@+id/tvTelefono"
+            android:text="Teléfono"
+            android:textColor="#444"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
